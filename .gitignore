@@ -1,0 +1,34 @@
+# Python virtual environments
+frontend/venv/
+backend/venv/
+
+# Environment variables / API keys
+.env
+.env.*
+*.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Node modules
+node_modules/
+
+# Build/dist
+dist/
+build/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Misc
+*.sqlite3

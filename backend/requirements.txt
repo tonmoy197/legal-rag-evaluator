@@ -1,0 +1,24 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pydantic-settings==2.6.1
+httpx==0.28.0
+python-dotenv==1.0.1
+
+# LLM Judges
+google-generativeai==0.8.3
+openai==1.57.2
+
+# Embeddings + Vector DB
+qdrant-client==1.12.1
+
+# Data & Metrics
+numpy==2.2.0
+pandas==2.2.3
+scikit-learn==1.5.2
+langdetect==1.0.9
+
+# Async & Utils
+anyio==4.7.0
+tenacity==9.0.0
+rich==13.9.4

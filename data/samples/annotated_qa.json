@@ -1,0 +1,47 @@
+[
+  {
+    "id": "qa_001",
+    "question": "What is the burden of proof under Section 101 of the Evidence Act 1872?",
+    "answer": "Under Section 101 of the Evidence Act 1872, whoever desires any Court to give judgment as to any legal right or liability dependent on the existence of facts which he asserts, must prove that those facts exist. The burden of proof lies on the party who asserts the affirmative.",
+    "reference_answer": "Section 101 places the burden of proof on the person who asserts the affirmative of an issue.",
+    "gold_label": 1,
+    "source_language": "en",
+    "act_reference": "Evidence Act 1872, s.101"
+  },
+  {
+    "id": "qa_002",
+    "question": "বাংলাদেশের দণ্ডবিধির ৩০২ ধারায় হত্যার শাস্তি কী?",
+    "answer": "Under Section 302 of the Penal Code 1860, whoever commits murder shall be punished with death, or imprisonment for life, and shall also be liable to fine.",
+    "reference_answer": "Section 302 prescribes death or life imprisonment for murder.",
+    "gold_label": 1,
+    "source_language": "bn",
+    "act_reference": "Penal Code 1860, s.302"
+  },
+  {
+    "id": "qa_003",
+    "question": "What are the rights of an arrested person under the Code of Criminal Procedure?",
+    "answer": "An arrested person has the right to be informed of the grounds of arrest, the right to bail in bailable offences, and the right to be produced before a magistrate within 24 hours.",
+    "reference_answer": "CrPC grants rights to information, bail, and production before magistrate within 24 hours.",
+    "gold_label": 1,
+    "source_language": "en",
+    "act_reference": "CrPC 1898, ss.50,56,57"
+  },
+  {
+    "id": "qa_004",
+    "question": "সাক্ষ্য আইনের কোন ধারায় স্বীকারোক্তি অগ্রহণযোগ্য হয়?",
+    "answer": "A confession is inadmissible if it was obtained through inducement, threat, or promise from a person in authority, as per Section 24 of the Evidence Act.",
+    "reference_answer": "Section 24 makes confessions irrelevant if caused by inducement, threat or promise.",
+    "gold_label": 1,
+    "source_language": "bn",
+    "act_reference": "Evidence Act 1872, s.24"
+  },
+  {
+    "id": "qa_005",
+    "question": "What constitutes abetment under the Penal Code?",
+    "answer": "Abetment is defined under Section 107 as instigating a person to commit an offence, engaging in conspiracy, or intentionally aiding the commission of an offence. The abettor need not be present at the scene.",
+    "reference_answer": "Section 107 defines abetment as instigation, conspiracy, or intentional aid.",
+    "gold_label": 1,
+    "source_language": "en",
+    "act_reference": "Penal Code 1860, s.107"
+  }
+]
