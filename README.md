@@ -28,7 +28,7 @@ legal-rag-evaluator/
 
 | Layer | Tech |
 |-------|------|
-| Judge LLMs | Gemini 2.5 Flash, GPT-4.1 |
+| Judge LLMs | Gemini 3.1 Pro, GPT-5.3|
 | Embeddings | Qwen (text-embedding-v3) |
 | Vector DB | Qdrant |
 | Backend | FastAPI + asyncio |
